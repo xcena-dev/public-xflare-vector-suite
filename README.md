@@ -2,10 +2,10 @@
 
 This repository distributes public XFLARE Vector Suite releases. Download the
 distribution archive and its `manifest.json` from
-[GitHub Releases](https://github.com/xcena-dev/public-xvector-suite/releases).
+[GitHub Releases](https://github.com/xcena-dev/public-xflare-vector-suite/releases).
 Each release's manifest records the component versions included in that release.
 
-The distribution contains the XVector and XArithmetic packages and examples,
+The distribution contains the XFLARE Vector and XArithmetic packages and examples,
 along with the XCENA Faiss integration source archive. See the selected release's
 assets for the available files.
 
